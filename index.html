@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>디저트 카페</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="js/jquery-3.7.1.min.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="index.html"
+          ><img src="img/gongcha_logo-header-m.png" alt="공차 로고"
+        /></a>
+      </h1>
+      <div class="bar"><i class="fa-solid fa-bars"></i></div>
+      <div class="headClose"><i class="fa-solid fa-xmark"></i></div>
+      <div class="wid">
+        <nav>
+          <ul>
+            <li><a href="#">About us</a></li>
+            <li><a href="#">Tea</a></li>
+            <li><a href="#">Menu</a></li>
+            <li><a href="#">Store</a></li>
+            <li><a href="#">Benefit</a></li>
+            <li><a href="#">Event & Notice</a></li>
+          </ul>
+        </nav>
+        <ul>
+          <li>
+            <a href="#"
+              ><i class="fa-solid fa-angle-right"></i>
+              <div class="fran">Franchise</div>
+              <div class="injur">창업문의</div></a
+            >
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </li>
+          <li>
+            <a href="#"><i class="fa-brands fa-kakao-talk"></i></a>
+          </li>
+          <li><a href="#">채용</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <div id="visual">
+      <div class="click">가맹문의 <br /><span>CLICK!</span></div>
+      <div class="inquiry">
+        <form>
+          <div class="warn">
+            ※ 타인의 개인정보를 도용하여 허위로 상담 신청을 하는 경우 IP추척 후
+            형사고발 처리가 될 수 있습니다.
+          </div>
+          <div class="info">
+            <h4>가맹 문의</h4>
+            <input type="text" placeholder="이름" />
+            <input type="text" placeholder="연락처" />
+            <select>
+              <option>지역선택</option>
+              <option>서울</option>
+              <option>경기</option>
+              <option>광주</option>
+              <option>부산</option>
+              <option>제주</option>
+            </select>
+            <div>
+              <input type="checkbox" class="check" />개인정보수집동의
+              <span>[보기]</span>
+            </div>
+            <input type="submit" value="문의하기" class="ask" />
+            <i class="fa-solid fa-xmark close"></i>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="container">
+      <section class="con1">
+        <div class="wid">
+          <h2>시즌 메뉴</h2>
+          <ul class="title">
+            <li class="on">아사이 트리플베리 워터</li>
+            <li>레몬 진저 콤부 티/에이드</li>
+            <li>골든 코코넛 라떼</li>
+          </ul>
+          <ul class="menu">
+            <li class="show">
+              <img src="img/mmth_menu_1.png" class="show" /><img
+                src="img/mmth_submenu_1.png"
+                class="show"
+              />
+              <div class="text">
+                <h3>아사이 트리플베리 워터</h3>
+                <p>
+                  <span>아사이베리</span>와 <span>트리플베리</span><br />
+                  (딸기, 블루베리, 라즈베리)가<br />
+                  어우러진 달콤하고<br />
+                  상큼한 <span>과일 워터</span>
+                </p>
+              </div>
+            </li>
+            <li>
+              <img src="img/mmth_menu_2.png" /><img
+                src="img/mmth_submenu_2.png"
+              />
+              <div class="text">
+                <h3>레몬 진저 콤부 티/에이드</h3>
+                <p>
+                  상큼한 <span>레몬</span>과<br />
+                  알싸한 <span>진저</span>가 어우러진<br />
+                  건강 콤부 티/에이드
+                </p>
+              </div>
+            </li>
+            <li>
+              <img src="img/mmth_menu_3.png" /><img
+                src="img/mmth_submenu_3.png"
+              />
+              <div class="text">
+                <h3>골든 코코넛 라떼</h3>
+                <p>
+                  부드러운 <span>코코넛 밀크</span>와<br />
+                  에스프레소가 어우러진<br />
+                  <span>고소하고 담백</span>한 풍미의 라떼
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="con2">
+        <ul class="tabTitle">
+          <li class="on">
+            <div>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p>신메뉴</p>
+          </li>
+          <li>
+            <div>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+            <p>베스트셀러</p>
+          </li>
+        </ul>
+        <div>
+          <ul class="new show">
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_new_1.png" />
+                <h4>옥수수 붕어다냥 밀크티</h4>
+                <p>
+                  단짠 매력의 초당옥수수와 은은한 자스민그린티, 미니펄 알갱이가
+                  옥수수 알갱이와 같은 식감을 더해주는 밀크티입니다.
+                </p>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_newSub_1.png" />
+                  <h4>옥수수 붕어다냥 밀크티</h4></a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_new_2.png" />
+                <h4>초코 붕어다냥 밀크</h4>
+                <p>
+                  진한 초콜릿라떼와 쫀득한 펄, 다크초코폼이 올라가 묵직한
+                  초콜릿의 매력이 더해진 밀크티입니다.
+                </p>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_newSub_2.png" />
+                  <h4>초코 붕어다냥 밀크</h4></a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_new_3.png" />
+                <h4>초코 얼그레이다냥 밀크티</h4>
+                <p>
+                  블렌딩한 우유와 향긋한 얼그레이와 찐한 초콜릿샷이 퍼져내리는
+                  묵직한 탈콤함의 초코밀크티입니다.
+                </p>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_newSub_3.png" />
+                  <h4>초코 얼그레이다냥 밀크티</h4></a
+                >
+              </div>
+            </li>
+          </ul>
+          <ul class="drink">
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_ame.png" />
+                <h4>아메리카노</h4>
+                <p>
+                  브라질, 콜롬비아 외 대표적인 원두 5가지를 블렌딩하여 찾은
+                  최적의 맛
+                </p>
+                <div class="sweet">
+                  SWEET
+                  <div class="cut1"></div>
+                </div>
+                <div class="ice">
+                  ICE
+                  <div class="cut2"></div>
+                </div>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_ame2.png" />
+                  <h4>아메리카노</h4></a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_straw.png" />
+                <h4>딸기 쿠기 스무디 + 펄</h4>
+                <p>
+                  얼그레이티로 만든 밀크 스무디에 달콤한 딸기와 바삭한 쿠키를
+                  더한 스무디와 쫄깃쫄깃한 펄
+                </p>
+                <div class="sweet">
+                  SWEET
+                  <div class="cut1"></div>
+                </div>
+                <div class="ice">
+                  ICE
+                  <div class="cut2"></div>
+                </div>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_straw2.png" />
+                  <h4>딸기 쿠기 스무디 + 펄</h4></a
+                >
+              </div>
+            </li>
+            <li>
+              <div class="hide">
+                <img src="img/gongcha_tea.png" />
+                <h4>우롱티 + 코코넛 + 밀크폼</h4>
+                <p>
+                  깊고 고소한 우롱차에 코코넛 젤리와 달콤짭쪼롬한 밀크폼을 올려
+                  다양한 식감과 함께 부드럽게 즐기는 오리지널티
+                </p>
+                <div class="sweet">
+                  SWEET
+                  <div class="cut1"></div>
+                </div>
+                <div class="ice">
+                  ICE
+                  <div class="cut2"></div>
+                </div>
+              </div>
+              <div class="look">
+                <a href="#"
+                  ><img src="img/gongcha_tea2.png" />
+                  <h4>우롱티 + 코코넛 + 밀크폼</h4></a
+                >
+              </div>
+            </li>
+          </ul>
+
+          <!-- <i class="fa-solid fa-angle-left"></i>
+          <i class="fa-solid fa-angle-right"></i> -->
+        </div>
+      </section>
+
+      <section class="con3">
+        <div>
+          <p class="top">01</p>
+          <p>04</p>
+        </div>
+        <div>
+          <div>생기충전</div>
+          <h2>복분자 찹쌀떡</h2>
+        </div>
+
+        <img src="img/dduck_main_visual_item03.png" alt="떡 사진" />
+        <div>
+          <h3>고창 복분자 찹쌀떡</h3>
+          <p>
+            향긋한 고창의 붉은 보석 복분자.<br />
+            새콤달콤한 건강 에너지.<br />
+            특별한 맛과 영양을 동시에 느껴보세요.
+          </p>
+          <a href="#">제품 소개 <i class="fa-solid fa-arrow-up"></i></a>
+        </div>
+      </section>
+
+      <section class="con4">
+        <div class="wid">
+          <p>공차 인스타그램에서 다양한 소식을 접해보세요.</p>
+          <h2>INSTAGRAM</h2>
+          <ul>
+            <li>
+              <a href="#"><img src="img/hibing_insta01.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta02.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta03.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta04.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta05.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta06.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta07.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta08.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta09.jpg" /></a>
+            </li>
+            <li>
+              <a href="#"><img src="img/hibing_insta10.jpg" /></a>
+            </li>
+          </ul>
+        </div>
+        <div class="instaadd">@GONGCHA</div>
+      </section>
+
+      <section class="con5">
+        <p>매장의 매출을 극대화하고 싶다면!</p>
+        <h2>샵인샵 & 배달창업</h2>
+        <ul>
+          <li>
+            <img src="img/hibing_chang01.jpg" />
+            <p>소자본 창업 가능</p>
+          </li>
+          <li>
+            <img src="img/hibing_chang02.jpg" />
+            <p>매출 부진 매장</p>
+          </li>
+          <li>
+            <img src="img/hibing_chang03.jpg" />
+            <p>손쉽고 간편한 운영</p>
+          </li>
+          <li>
+            <img src="img/hibing_chang04.jpg" />
+            <p>매장 내 남는 공간 활용</p>
+          </li>
+        </ul>
+        <div class="left">ALWAYS GONGCHA ALWAYS GONGCHA ALWAYS GONGCHA</div>
+        <div class="right">ALWAYS GONGCHA ALWAYS GONGCHA ALWAYS GONGCHA</div>
+      </section>
+    </div>
+
+    <footer>
+      <!-- <img src="img/mammoth_logo2.webp" /> -->
+      <div class="left">
+        <div>
+          <img src="img/mammoth_logo2.png" />
+          <p>GONGCHA</p>
+        </div>
+        <ul>
+          <li>
+            <a href="#"><img src="img/mammoth_sns01.png" /></a>
+          </li>
+          <li>
+            <a href="#"><img src="img/mammoth_sns02.png" /></a>
+          </li>
+          <li>
+            <a href="#"><img src="img/mammoth_sns03.png" /></a>
+          </li>
+        </ul>
+      </div>
+      <div class="right">
+        <div class="top">
+          <div>
+            <h4>마케팅 및 제휴 관련 문의 <a href="#">pr@mmth.co.kr</a></h4>
+            <h4>입점제안 및 가맹문의<a href="#">realty@mmth.co.kr</a></h4>
+          </div>
+        </div>
+        <div class="middle">
+          [본사] 서울특별시 송파구 삼전로 2길 57 (주)매머드커피랩<br />
+          <span
+            >[영남사업부] 부산광역시 해운대구 센텀중아로 48, 13층(우동,
+            에이스하이테크21)</span
+          ><br /><span>대표이사 : 김범수, 최경환</span>│<span
+            >대표번호 : 1533-1694</span
+          >
+          │<span>대표메일 : help@mmth.co.kr</span><br /><span
+            >가맹문의 : 1566-1684</span
+          >
+          │<span>사업자등록번호 : 105-87-79176</span> │<span
+            >통신판매업 신고번호 : 제2024-서울송파-1134호</span
+          ><br />
+          <p>
+            <a href="#">개인정보처리방침</a>
+            <a href="#">서비스 이용약관</a>
+            <a href="#">위치기반서비스 이용약관</a>
+          </p>
+        </div>
+        <div class="copy">
+          <p>
+            ⓒ2023.MAMMOTH COFFEE, ULdesign. All Rights Reserved. Created by
+            <a href="#">ULdesign</a>.
+          </p>
+        </div>
+      </div>
+      <ul>
+        <li>
+          <img src="img/mammoth_quick_icon01.png" />
+          <p>매장 찾기</p>
+        </li>
+        <li>
+          <div class="ex">
+            <img src="img/mammoth_inq_icon02.png" />
+            <p>고객센터</p>
+          </div>
+        </li>
+        <li class="up"><i class="fa-solid fa-chevron-up"></i></li>
+      </ul>
+    </footer>
+
+    <script src="js/custom.js"></script>
+  </body>
+</html>
