@@ -36,11 +36,11 @@ body {
     font-family: "Noto Sans KR", sans-serif;
   }
   header h1 {
-    /* width: 30%; */
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
+    z-index: 5;
   }
   header h1 img {
     width: 200px;
@@ -177,7 +177,6 @@ body {
   /*비주얼_가맹문의 버튼*/
   #visual .click {
     width: 150px;
-    /* -> 포지션으로 띄우면 지정 안해도 글자 크기만큼만 가져감, 안띄웠으면 너비를 줘야함. 안그러면 한줄 전체에 적용됨*/
     height: 150px;
     text-align: center;
     align-content: center;
@@ -200,7 +199,6 @@ body {
   /* 비주얼_문의창 */
   #visual .inquiry {
     width: 100%;
-    /* height: 200px; */
     background-color: transparent;
     position: absolute;
     bottom: 0;
@@ -243,7 +241,6 @@ body {
   }
 
   #visual .inquiry .info > div {
-    /* align-content: center; */
     cursor: pointer;
   }
   #visual .inquiry .info > div .check {
@@ -274,7 +271,7 @@ body {
 
   /*컨테이너_1st*/
   .con1 {
-    height: 100vh;
+    min-height: 100vh;
     align-content: center;
     background-color: rgb(255, 251, 245);
   }
@@ -293,7 +290,6 @@ body {
     display: flex;
     margin: 0px auto;
     justify-content: center;
-    /* color: white; */
     gap: 10px;
     margin: 40px 0px;
   }
@@ -319,7 +315,7 @@ body {
     width: 90%;
     margin: 0px auto;
     display: flex;
-    align-items: flex-start; /*플렉스 한 자식들이 각자 높이를 가질 수 있음, 높이 연동 안됨*/
+    align-items: flex-start; 
     align-items: center;
     justify-content: center;
     position: relative;
@@ -328,7 +324,7 @@ body {
   .con1 .menu li {
     width: 100%;
     display: none;
-    align-items: flex-start; /*플렉스 한 자식들이 각자 높이를 가질 수 있음, 높이 연동 안됨*/
+    align-items: flex-start; 
     align-items: center;
     justify-content: center;
     position: relative;
@@ -396,11 +392,6 @@ body {
     color: #a57454;
   }
 
-  /*  */
-  /*  */
-  /*  */
-  /*  */
-  /*  */
   /*컨테이너_2nd*/
   .con2 {
     width: 1200px;
@@ -435,23 +426,16 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    /* display: none; */
-
     transition: 0.3s;
     opacity: 0;
     visibility: hidden;
     border-radius: 40px;
-    /* background-color: #bf0b34; */
   }
   .tabTitle li span {
     width: 50px;
     aspect-ratio: 1/1;
     display: block;
     background-color: #bf0b34;
-    /* border-radius: 50%; */
-
-    /* transition: 0.5s; */
-    /* transform: scale(0.5); */
     transition: border-radius 0.5s ease;
   }
   .tabTitle li span:not(span:nth-child(1)) {
@@ -465,7 +449,6 @@ body {
   .con2 .tabTitle li:hover,
   .con2 .tabTitle li.on {
     background-color: transparent;
-    /* opacity: 0; */
     color: white;
     font-weight: bold;
   }
@@ -478,12 +461,10 @@ body {
   .con2 .tabTitle li:hover span,
   .con2 .tabTitle li.on span {
     border-radius: 50%;
-    /* transform: scale(1); */
   }
 
   /*컨테이너_2nd_제품 소개*/
   .con2 > div ul {
-    /* display: flex; */
     gap: 70px;
     display: none;
   }
@@ -492,7 +473,7 @@ body {
   }
   .con2 > div li {
     width: calc(100% / 3);
-    height: 470px; /*?*/
+    height: 470px;
     position: relative;
     text-align: center;
   }
@@ -516,12 +497,12 @@ body {
   .con2 > div li .look {
     position: absolute;
     top: 0;
-    opacity: 0; /*이때 display:none으로 사라지게 했다면 다시 나타나게 할 때는 무슨 코드를 써야함??*/
+    opacity: 0;
   }
   .con2 > div li:hover .hide {
     animation: turn 0.7s 1;
-    opacity: 0; /*이거 안넣으면 애니 끝나고 다시 이미지 나타남*/
-  } /*li에 호버하지 않고 .hide에 직접 호버하면 무한 깜빡임 생김. .hide에 닿는 순간 .hide가 사라지는데 그럼 호버가 풀려서 다시 나타나고 닿으니까 다시 사라지고..의 무한반복인듯*/
+    opacity: 0;
+  }
   @keyframes turn {
     0% {
       transform: rotateY(0deg);
@@ -536,7 +517,6 @@ body {
     }
   }
   .con2 > div li:hover .look {
-    /*opacity: 1;*/
     animation: turn2 0.7s 1;
     opacity: 1;
   }
@@ -620,7 +600,7 @@ body {
     gap: 50px;
     background-color: rgb(176, 157, 134);
     justify-content: center;
-    margin: 0px auto; /*가운데 정렬 마음에 안듦*/
+    margin: 0px auto;
   }
   .con3 img {
     width: 30%;
@@ -684,7 +664,6 @@ body {
 
   /*컨테이너_4th*/
   .con4 {
-    /*background-color: rgb(255, 222, 214);*/
     background-color: rgb(255, 247, 244);
     position: relative;
   }
@@ -723,9 +702,7 @@ body {
     display: flex;
     flex-wrap: wrap;
     gap: 15px;
-    position: relative; /*밑 글씨를 아래로 넣기 위해 z인덱스 필요 -> 근데 그러려면 포지션이 필요 -> 다른걸 쓰긴 좀 그래서 만만한 relative를 넣었음 -> 근데 그랬더니 글씨가 .con4가 아니라 여기 붙는 느낌??? -> 씁 .con4의 렐러티브를 없애면 @공차 글씨도 어딘가로 사라져버리는거 보면 얘를 기준으로 삼게 되는 건 아닌 것 같은데... 근데 왜 얘를 적용하니까 글씨 위치가 변했지?? -> 아니 걍 뭔가가 이상한데??? 그리고 원본에서는 뒷글씨 드래그가 되는데 내가 한건 드래그가 안됨 뭔가 다르고 잘못된 방법을 쓴듯.. 어 아니다 드래그 된다
-  >> 아무튼 내가 한 것처럼, 글씨에 앱솔루트&인덱스 적용하고, ul에도 렐러티브&인덱스 적용하는 식으로 하는게 맞다고 함!
-  >> 다른 방식으로는 글씨를 이미지로 만들어서 배경이미지로 넣는 방식이 있음*/
+    position: relative;
     z-index: 2;
   }
 
@@ -849,7 +826,7 @@ body {
     to {
       transform: translateX(800px);
     }
-  } /*왜 left랑 right랑 속도가 다른 것 같지?? 그리괴 left는 translate를 바꿔도 바꾼것 같지가 않음...*/
+  }
 
   /*푸터*/
   footer {
@@ -904,7 +881,6 @@ body {
     align-items: center;
   }
   footer .top h4 {
-    /*font-weight: normal;*/
     color: rgb(85, 48, 21);
     font-size: 15px;
   }
@@ -916,7 +892,7 @@ body {
     color: rgb(85, 48, 21);
     font-weight: bold;
     font-size: 19px;
-  } /*씁... 미묘하게 글씨 위에 여백이 있어서 왼쪽이랑 오른쪽이랑 정렬이 안맞는데 우짜지..*/
+  }
   footer .right .top a:first-child {
     margin-bottom: 10px;
   }
@@ -978,12 +954,8 @@ body {
   }
   footer > ul li {
     padding: 15px 0px;
-    /*margin: 0px 20px;*/
     font-weight: bold;
   }
-  /*으으음.... ul 사이사이에 있는 줄을 어떻게 넣어야 하지?? 공백을 패딩으로 주면 줄이 끝까지 가서, 공백을 마진으로 주면 호버 할 때 배경색 변화가 제대로 안들어감...
--> 실패..
--> li 안에 넣은 애들을 div로 한번 감싸고 걔한테 border 주기, li한테는 패딩 주기 를 하면 된다고 해서 해봤는데 여전히 실패... 선짧고 호버할 때 배경색도 꽉차게 들어가는데, 두번째 칸의 호버 배경색과 border 라인 위치를 맞추질 못하겠음. 배경색보다 라인이 안쪽으로 들어옴...*/
   footer > ul li:first-child {
     border-radius: 20px 20px 0px 0px;
   }
@@ -992,7 +964,6 @@ body {
     border-bottom: 1px solid rgba(152, 86, 39, 0.5);
     border-top-width: 60%;
     padding: 20px;
-    /*  box-sizing: border-box;*/
   }
   footer > ul li:last-child {
     color: white;
@@ -1187,7 +1158,6 @@ body {
   /*비주얼_가맹문의 버튼*/
   #visual .click {
     width: 150px;
-    /* -> 포지션으로 띄우면 지정 안해도 글자 크기만큼만 가져감, 안띄웠으면 너비를 줘야함. 안그러면 한줄 전체에 적용됨*/
     height: 150px;
     text-align: center;
     align-content: center;
@@ -1210,7 +1180,6 @@ body {
   /* 비주얼_문의창 */
   #visual .inquiry {
     width: 100%;
-    /* height: 200px; */
     background-color: transparent;
     position: absolute;
     bottom: 0;
@@ -1255,7 +1224,6 @@ body {
   }
 
   #visual .inquiry .info > div {
-    /* align-content: center; */
     cursor: pointer;
     font-size: clamp(13px, 1.5vw, 18px);
     display: flex;
@@ -1288,12 +1256,11 @@ body {
 
   /*컨테이너_1st*/
   .con1 {
-    height: 100vh;
+    min-height: 100vh;
     align-content: center;
     background-color: rgb(255, 251, 245);
   }
   .con1 .wid {
-    /* width: 1200px; */
     margin: 0px auto;
     text-align: center;
   }
@@ -1307,7 +1274,6 @@ body {
     display: flex;
     margin: 0px auto;
     justify-content: center;
-    /* color: white; */
     gap: 10px;
     margin: 40px 0px;
   }
@@ -1334,7 +1300,7 @@ body {
     width: 90%;
     margin: 0px auto;
     display: flex;
-    align-items: flex-start; /*플렉스 한 자식들이 각자 높이를 가질 수 있음, 높이 연동 안됨*/
+    align-items: flex-start;
     align-items: center;
     justify-content: center;
     position: relative;
@@ -1343,7 +1309,7 @@ body {
   .con1 .menu li {
     width: 100%;
     display: none;
-    align-items: flex-start; /*플렉스 한 자식들이 각자 높이를 가질 수 있음, 높이 연동 안됨*/
+    align-items: flex-start;
     align-items: center;
     justify-content: center;
     position: relative;
@@ -1413,7 +1379,6 @@ body {
 
   /*컨테이너_2nd*/
   .con2 {
-    /* width: 1200px; */
     margin: 0px auto;
   }
 
@@ -1435,7 +1400,6 @@ body {
     text-align: center;
     border-radius: 40px;
     cursor: pointer;
-
     transition: 0.3s;
   }
 
@@ -1445,23 +1409,16 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    /* display: none; */
-
     transition: 0.3s;
     opacity: 0;
     visibility: hidden;
     border-radius: 40px;
-    /* background-color: #bf0b34; */
   }
   .tabTitle li span {
     width: 50px;
     aspect-ratio: 1/1;
     display: block;
     background-color: #bf0b34;
-    /* border-radius: 50%; */
-
-    /* transition: 0.5s; */
-    /* transform: scale(0.5); */
     transition: border-radius 0.5s ease;
   }
   .tabTitle li span:not(span:nth-child(1)) {
@@ -1475,7 +1432,6 @@ body {
   .con2 .tabTitle li:hover,
   .con2 .tabTitle li.on {
     background-color: transparent;
-    /* opacity: 0; */
     color: white;
     font-weight: bold;
   }
@@ -1488,7 +1444,6 @@ body {
   .con2 .tabTitle li:hover span,
   .con2 .tabTitle li.on span {
     border-radius: 50%;
-    /* transform: scale(1); */
   }
 
   /*컨테이너_2nd_제품 소개*/
@@ -1501,7 +1456,7 @@ body {
   }
   .con2 > div li {
     width: calc(100% / 3);
-    height: 470px; /*?*/
+    height: 470px;
     position: relative;
     text-align: center;
   }
@@ -1509,7 +1464,6 @@ body {
     margin-top: 18px;
   }
   .con2 > div li p {
-    /* width: 250px; */
     margin: 15px auto;
     font-size: 14px;
     color: #777;
@@ -1525,12 +1479,12 @@ body {
   .con2 > div li .look {
     position: absolute;
     top: 0;
-    opacity: 0; /*이때 display:none으로 사라지게 했다면 다시 나타나게 할 때는 무슨 코드를 써야함??*/
+    opacity: 0;
   }
   .con2 > div li:hover .hide {
     animation: turn 0.7s 1;
-    opacity: 0; /*이거 안넣으면 애니 끝나고 다시 이미지 나타남*/
-  } /*li에 호버하지 않고 .hide에 직접 호버하면 무한 깜빡임 생김. .hide에 닿는 순간 .hide가 사라지는데 그럼 호버가 풀려서 다시 나타나고 닿으니까 다시 사라지고..의 무한반복인듯*/
+    opacity: 0; 
+  } 
   @keyframes turn {
     0% {
       transform: rotateY(0deg);
@@ -1545,7 +1499,6 @@ body {
     }
   }
   .con2 > div li:hover .look {
-    /*opacity: 1;*/
     animation: turn2 0.7s 1;
     opacity: 1;
   }
@@ -1629,7 +1582,7 @@ body {
     gap: 50px;
     background-color: rgb(176, 157, 134);
     justify-content: center;
-    margin: 0px auto; /*가운데 정렬 마음에 안듦*/
+    margin: 0px auto;
   }
   .con3 img {
     width: 30%;
@@ -1693,12 +1646,10 @@ body {
 
   /*컨테이너_4th*/
   .con4 {
-    /*background-color: rgb(255, 222, 214);*/
     background-color: rgb(255, 247, 244);
     position: relative;
   }
   .con4 .wid {
-    /* width: 1200px; */
     text-align: center;
     margin: 0px auto;
   }
@@ -1919,7 +1870,6 @@ body {
     width: 55%;
     display: flex;
     justify-content: space-between;
-    /* align-items: center; */
     gap: 10px;
   }
   footer .top h4 {
@@ -1993,7 +1943,6 @@ body {
   }
   footer > ul li {
     padding: 15px 0px;
-    /*margin: 0px 20px;*/
     font-weight: bold;
   }
   footer > ul li:first-child {
@@ -2004,7 +1953,6 @@ body {
     border-bottom: 1px solid rgba(152, 86, 39, 0.5);
     border-top-width: 60%;
     padding: 20px;
-    /*  box-sizing: border-box;*/
   }
   footer > ul li:last-child {
     color: white;
@@ -2209,7 +2157,6 @@ body {
   /* 비주얼_문의창 */
   #visual .inquiry {
     width: 100%;
-    /* height: 200px; */
     background-color: transparent;
     position: absolute;
     bottom: 0;
@@ -2225,7 +2172,6 @@ body {
 
   /* 비주얼_문의창_하단 정보 */
   #visual .inquiry .info {
-    /* display: flex; */
     justify-content: center;
     align-items: center;
     gap: 10px;
@@ -2235,9 +2181,7 @@ body {
     position: relative;
   }
   #visual .inquiry .info h4 {
-    /* width: 150px; */
     font-size: clamp(18px, 4vw, 25px);
-    /* text-align: center; */
     margin-bottom: 5px;
   }
 
@@ -2298,7 +2242,6 @@ body {
     background-color: rgb(255, 251, 245);
   }
   .con1 .wid {
-    /* width: 1200px; */
     margin: 0px auto;
     text-align: center;
   }
@@ -2396,12 +2339,10 @@ body {
 
   /*컨테이너_1st_메뉴 소개 텍스트*/
   .con1 .menu .text {
-    /* width: 50%; */
     margin-top: 50px;
   }
   .con1 .menu .text h3 {
     font-size: clamp(25px, 5vw, 30px);
-    /* font-size: 30px; */
     color: #8b522c;
     text-align: center;
   }
@@ -2420,7 +2361,6 @@ body {
 
   /*컨테이너_2nd*/
   .con2 {
-    /* width: 1200px; */
     margin: 0px auto;
   }
 
@@ -2597,7 +2537,6 @@ body {
 
   /*컨테이너_3rd*/
   .con3 {
-    /* display: flex; */
     align-items: center;
     gap: 30px;
     background-color: rgb(176, 157, 134);
@@ -2787,7 +2726,6 @@ body {
   .con5 ul {
     width: 90%;
     margin: 0px auto;
-    /* display: flex; */
     justify-content: center;
     gap: 15px;
     margin: 0px auto 80px;
@@ -2876,7 +2814,6 @@ body {
   footer .right .top > div {
     display: flex;
     gap: 10px;
-    /* justify-content: space-between; */
   }
   footer .top h4 {
     color: rgb(85, 48, 21);
@@ -2963,8 +2900,6 @@ body {
   footer > ul li:nth-child(2) {
     border-top: 1px solid rgba(152, 86, 39, 0.5);
     border-bottom: 1px solid rgba(152, 86, 39, 0.5);
-    /* padding: 10px; */
-    /*  box-sizing: border-box;*/
   }
   footer > ul li:last-child {
     color: white;

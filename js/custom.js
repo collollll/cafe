@@ -87,9 +87,8 @@ let setCon4 = new IntersectionObserver(
           }
           setTimeout(() => {
             box.classList.add("show");
-          }, index * 500); // 150ms 간격으로 순차 등장
+          }, index * 500);
         });
-        // setCon4.unobserve(con4); // 한 번만 실행
       }
     });
   },
